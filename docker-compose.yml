@@ -16,6 +16,8 @@ services:
       interval: 5s
       timeout: 5s
       retries: 20
+    networks:
+      - postgres_network
 
   metabase:
     image: metabase/metabase:v0.65.2.x

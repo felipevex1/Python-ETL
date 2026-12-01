@@ -1,6 +1,6 @@
 {
-  "entrada": "C:\\Users\\notvi\\Downloads\\US_Accidents_March23.csv",
-  "saida": "C:\\Users\\notvi\\Downloads\\US_Accidents_March23-tratado.csv",
+  "entrada": "C:\\Users\\Felipe\\Desktop\\BD3\\Python-ETL\\US_Accidents_March23.csv",
+  "saida": "C:\\Users\\Felipe\\Desktop\\BD3\\Python-ETL\\US_Accidents_March23-tratado.csv",
   "contagens": {
     "lidas": 7728394,
     "vazias": 0,
@@ -40,6 +40,7 @@
   },
   "sha256_original": "e3e9f962e3e2289db1bdce91623abbcf9ba4d7bfc1adb091c8aeee6c2639d204",
   "original_preservado": true,
+  "semente_dados_ficticios": 2026,
   "status": "CSV GERADO",
   "observacoes": [
     "CSV não armazena tipos: importar datas como TIMESTAMP e booleanos como BOOLEAN.",
@@ -47,6 +48,9 @@
     "is_capital=false para DC; AK e HI são rejeitados por estarem fora do escopo.",
     "IDs divergentes exigem revisão; a primeira ocorrência válida é mantida.",
     "Agrupamento climático remove intensidade e sufixos de vento; snow sempre vira Neve.",
-    "Carga de dimensões, geração de chaves e carga da fato no PostgreSQL não executadas."
+    "periodo_dia, tipo_dia, feriado e tipo_feriado são REAIS, derivados do Start_Time.",
+    "Feriados consideram a data oficial (não a folga transferida); Juneteenth a partir de 2021.",
+    "tipo_veiculo, faixa_etaria_condutor e qtd_veiculos são FICTÍCIOS (uso demonstrativo).",
+    "Regra fictícia: 60% dos acidentes graves têm 3 a 5 veículos; demais casos 1 a 3."
   ]
 }
